@@ -1,0 +1,99 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Home | InkSpace
+{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/pages/home.css' %}">
+{% endblock %}
+
+
+{% block content %}
+
+<section class="hero-section">
+
+    <div class="container hero-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                ✦ A PLACE FOR CURIOUS MINDS
+            </span>
+
+            <h1>
+                Stories that
+                <span>inspire.</span>
+                Ideas that
+                <span>matter.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover fresh perspectives, explore meaningful ideas
+                and read stories from people who have something
+                interesting to share.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#" class="btn btn-dark">
+                    Explore Stories →
+                </a>
+
+                <a href="#" class="secondary-link">
+                    Learn More
+                </a>
+
+            </div>
+
+            <div class="hero-note">
+                <span class="note-dot"></span>
+                Your next interesting read starts here.
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT VISUAL -->
+        <div class="hero-visual">
+
+            <div class="visual-card">
+
+                <span class="card-label">
+                    EDITOR'S PICK
+                </span>
+
+                <div class="card-decoration">
+                    ✳
+                </div>
+
+                <div class="card-bottom">
+
+                    <span>THOUGHTS & IDEAS</span>
+
+                    <h2>
+                        The beauty of thinking differently.
+                    </h2>
+
+                    <p>
+                        5 min read · Featured story
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="floating-card">
+                <span>✦</span>
+                Read something new today.
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
